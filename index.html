@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment 8 | Mannan</title>
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: large;
+            background-color: rgb(63, 32, 32);
+        }
+
+        #header {
+            padding: 10px;
+            margin: 10px;
+            text-decoration: underline;
+            text-align: center;
+        }
+
+        #body {
+            border: 3px solid black;
+            border-radius: 10px;
+            width: 600px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .fo {
+            text-align: center;
+            line-height: 2;
+        }
+
+        input,
+        select {
+            padding: 5px;
+            margin: 5px;
+        }
+
+        .submit {
+
+            border: 5px;
+            border-radius: 5px;
+            background-color: black;
+            margin: 20px;
+            padding: 15px;
+            font-size: large;
+            color: white;
+        }
+
+
+        .submit:hover {
+            background-color: rgb(10, 9, 9);
+            color: rgb(228, 135, 29);
+            cursor: pointer;
+        }
+
+        .ass {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1>
+            <p class="ass">Assignment No : 8</p>
+        </h1>
+    </center>
+    <div id="body">
+
+        <div id="header">
+            <h1>Student Admission Form</h1>
+        </div>
+
+        <form class="fo">
+
+            First Name
+            <input type="text" size="15">
+
+            Last Name
+            <input type="text" size="15">
+            <br>
+            <br>
+
+            Father Name
+            <input type="text" size="20">
+            <br>
+            <br>
+
+            Date Of Birth
+            <input type="date">
+            <br>
+
+            <p>Gender
+
+                <input type="radio" name="genre" value="mal" checked="checked" /> Male
+                <input type="radio" name="genre" value="fem" />
+                Female
+
+            </p>
+
+
+
+            Class
+            <input type="text" size="10">
+            <br>
+            <br>
+
+            Email
+            <input type="email" size="25">
+            <br>
+            <br>
+
+            Phone
+            <input type="tel" size="15" maxlength="11">
+            <br>
+            <br>
+            Address
+
+            <textarea rows="3" cols="30" maxlength="90"></textarea>
+            <br><br>
+
+            <input type="submit" value="Submit" class="submit">
+            <input type="reset" value="Reset" class="submit">
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
